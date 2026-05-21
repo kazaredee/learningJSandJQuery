@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practise</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+    <main>
+        <form id="signIn">
+            <input type="text" name="FullName" placeholder="Full Name" id="name">
+            <button type="button" id="change">Change</button>
+        </form>
+    </main>
+
+    <section>
+        <h1>Hello</h1>
+        <p id="who">Person</p>
+    </section>
+
+</body>
+<script>
+    $("#change").click(function() {
+        let name = $("#name").val();
+
+        $("#who").html(name);
+    })
+</script>
+
+</html>
